@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Eventos TechEvent</title>
+</head>
+
+<body>
+    <h1>Gestión de Eventos</h1>
+
+    <h3>Registrar Evento</h3>
+    <input type="text" id="nombre" placeholder="Nombre del evento">
+    <input type="text" id="tipo" placeholder="Tipo (Ej: Conferencia)">
+    <input type="text" id="fecha" placeholder="Fecha">
+    <input type="number" id="capacidad" placeholder="Capacidad">
+    <input type="number" id="ponenteId" placeholder="ID del Ponente">
+    <button onclick="registrarEvento()">Registrar</button>
+
+    <h3>Lista de Eventos</h3>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Tipo</th>
+                <th>Fecha</th>
+                <th>Ponente</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody id="listaEventos"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
